@@ -14,6 +14,6 @@ Gift for my brother!!🥹 (the picture above and below)
 
 [Yuki’s](https://github.com/FALSEIDENITIES) gift!! Uika
 <img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/00bc3c80-5f76-4ce8-b4a1-9f8f33973e30" />
-Kiyo’s gift!! Funkbeat
+[Kiyo’s](https://github.com/DoctorFunkbeat)  gift!! Funkbeat
 <img width="828" height="831" alt="image" src="https://github.com/user-attachments/assets/94c430a8-930a-4469-a7f8-0a632441b5bc" />
 im not done with everyone’s gift! they will be done tomorrow morning at 10-12 am cst time
