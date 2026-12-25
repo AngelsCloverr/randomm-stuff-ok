@@ -17,4 +17,7 @@ Gift for my brother!!🥹 (the picture above and below)
 
 [Kiyo’s](https://github.com/DoctorFunkbeat)  gift!! Funkbeat
 <img width="828" height="831" alt="image" src="https://github.com/user-attachments/assets/94c430a8-930a-4469-a7f8-0a632441b5bc" />
+Dino’s gift!! DinoLuka
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/35beba91-0577-460e-b154-142ef86d3acb" />
+
 im not done with everyone’s gift! they will be done tomorrow morning at 10-12 am cst time
