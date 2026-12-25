@@ -12,7 +12,7 @@ Miku 🦐🦐
 Gift for my brother!!🥹 (the picture above and below)
 <img width="3013" height="2589" alt="image" src="https://github.com/user-attachments/assets/e885711e-9ef7-4789-b47b-e4d4b026a74e" />
 
-Yuki’s gift!! Uika
+[Yuki’s](https://github.com/FALSEIDENITIES) gift!! Uika
 <img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/00bc3c80-5f76-4ce8-b4a1-9f8f33973e30" />
 Kiyo’s gift!! Funkbeat
 <img width="828" height="831" alt="image" src="https://github.com/user-attachments/assets/94c430a8-930a-4469-a7f8-0a632441b5bc" />
